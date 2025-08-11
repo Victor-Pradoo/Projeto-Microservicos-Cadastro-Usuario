@@ -12,3 +12,10 @@ Este microserviço faz parte de um projeto com o intuito de simular o cadastro d
 # Responsabilidades deste serviço
 * Salvar o usuário criado no banco de dados
 * publicar uma mensagem contendo o nome e email do usuário cadastrado para o Broker.
+
+# Como executar o projeto:
+* Preencha o arquivo "application.properties" com as seguintes informações:
+    * Usuário e senha do banco de dados utilizado
+    * URL da instância criada para executar o RabbitMQ no CloudAMQP
+    * Nome da fila para a qual será encaminhado a mensagem de usuário cadastrado 
+* Execute o UserApplication.java
